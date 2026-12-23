@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="مساحتي — روابط ومكتبة شخصية متجددة"><meta name="theme-color" content="#f8f6f1">
+  <title>مساحتي — مساحة شخصية</title><link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="wordmark" href="#home">مساحتي<span> .</span></a><nav><a href="#about" data-i18n="aboutNav">عنّي</a><a href="#links" data-i18n="linksNav">روابطي</a><a href="#feed" data-i18n="feedNav">المكتبة</a></nav><button class="lang-toggle" id="langToggle" type="button">EN</button></header>
+  <main id="home">
+    <section class="hero"><div class="hero-cover" id="cover"></div><div class="hero-content"><img class="avatar" id="avatar" alt="الصورة الشخصية"><div class="identity"><span class="eyebrow" id="handle"></span><h1 id="name"></h1><p id="tagline"></p></div><a class="button primary" href="#links" data-i18n="connect">تواصل معي</a></div></section>
+    <section class="intro section" id="about"><div><span class="eyebrow" data-i18n="aboutEyebrow">أهلًا بك في مساحتي</span><h2 id="introTitle"></h2><p id="bio" class="muted"></p></div><div class="location" id="location"></div></section>
+    <section class="section social-section" id="links"><div class="section-heading"><div><span class="eyebrow" data-i18n="linksEyebrow">على الإنترنت</span><h2 data-i18n="linksTitle">روابطي</h2></div><a id="qrLink" class="text-link" href="#qr" data-i18n="qrLink">بطاقة QR ↓</a></div><div class="social-grid" id="socialLinks"></div></section>
+    <section class="section feed-section" id="feed"><div class="section-heading"><div><span class="eyebrow" data-i18n="feedEyebrow">مختارات ومساحة للنشر</span><h2 data-i18n="feedTitle">المكتبة والمنشورات</h2></div><label class="search"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" data-i18n-placeholder="search" placeholder="ابحث في المنشورات"></label></div><div class="filters" id="filters"></div><div class="post-grid" id="postGrid"></div><p class="empty-state" id="emptyState" hidden data-i18n="empty">لا توجد نتائج مطابقة.</p></section>
+    <section class="section qr-section" id="qr"><div><span class="eyebrow" data-i18n="qrEyebrow">شارك مساحتي</span><h2 data-i18n="qrTitle">كل شيء في مكان واحد</h2><p class="muted" data-i18n="qrDesc">امسح الرمز لزيارة صفحتي أو نزّل بطاقة المشاركة.</p><button class="button primary" id="downloadQr" data-i18n="downloadQr">تحميل بطاقة QR</button></div><div class="qr-card"><canvas id="qrCanvas" width="240" height="240" aria-label="رمز QR"></canvas><span id="publicUrl"></span></div></section>
+  </main><footer><span id="footerName"></span><span data-i18n="footer">صُنعت بعناية · مساحتي</span><a href="admin.html" class="admin-link" data-i18n="admin">إدارة الموقع</a></footer>
+  <script src="js/qrcode.js"></script><script src="js/app.js"></script>
+</body></html>

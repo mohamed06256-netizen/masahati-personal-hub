@@ -1,0 +1,14 @@
+{
+  "profile": {"nameAr":"اسمك هنا","nameEn":"Your name","handle":"@yourhandle","taglineAr":"مساحة تجمع ما أشارك وأحب","taglineEn":"A little space for what I share and love","bioAr":"مرحبًا بك في مساحتي الشخصية. هنا تجد روابط حساباتي، وكتاباتي، وما أشاركه من كتب وأصوات وفيديوهات.","bioEn":"Welcome to my personal space. Find my links, writing, books, audio, and videos here.","locationAr":"🌍 أضف موقعك","locationEn":"🌍 Add your location","cover":"","avatar":""},
+  "links": [
+    {"id":"instagram","labelAr":"إنستغرام","labelEn":"Instagram","handle":"@yourhandle","url":"https://instagram.com/","visible":true,"order":1},
+    {"id":"youtube","labelAr":"يوتيوب","labelEn":"YouTube","handle":"قناتي","url":"https://youtube.com/","visible":true,"order":2},
+    {"id":"telegram","labelAr":"تيليجرام","labelEn":"Telegram","handle":"@yourhandle","url":"https://t.me/","visible":true,"order":3},
+    {"id":"whatsapp","labelAr":"واتساب","labelEn":"WhatsApp","handle":"راسلني","url":"https://wa.me/","visible":true,"order":4}
+  ],
+  "posts": [
+    {"id":"welcome","type":"news","titleAr":"أهلًا بك في مساحتي","titleEn":"Welcome to my space","excerptAr":"هذه مساحة شخصية تجمع روابطك ومشاركاتك. عدّل هذا المنشور من لوحة التحكم.","url":"","date":"2026-12-23","pinned":true,"published":true},
+    {"id":"sample-video","type":"video","titleAr":"أضف أول فيديو لك","titleEn":"Add your first video","excerptAr":"شارك فيديوهاتك المفضلة أو أعمالك الجديدة مع زوار مساحتك.","url":"","date":"2026-12-23","pinned":false,"published":true},
+    {"id":"sample-book","type":"book","titleAr":"مكتبتك تبدأ هنا","titleEn":"Your library starts here","excerptAr":"أضف كتابًا أو قصة قصيرة أو نشيدًا من لوحة التحكم.","url":"","date":"2026-12-23","pinned":false,"published":true}
+  ]
+}
