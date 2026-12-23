@@ -12,11 +12,9 @@ A bilingual, responsive personal landing page and editorial feed. The site is st
 
 - Visit `/admin.html` on the published site.
 - Use **Local preview** to experiment in this browser, or connect with a fine-grained personal access token limited to this repository and **Contents: Read and write** permission.
-- The token is held only in page memory for the current admin session. Never add it to site files or share it; revoke it when finished on a shared device.
-- Edit the profile, social links, and posts, then choose **Publish changes**. This commits updated `data.json` to the selected branch. You can export/import the JSON as a backup.
+- The token stays in page memory for the active admin session and is never saved to browser storage. Revoke it after use on a shared device.
+- Edit the profile, social links, and posts, then choose **Publish changes**. This commits updated `data/content.json` and uploaded images to the selected branch. Export/import JSON backups from the admin panel.
 
-The site is not an authentication system. GitHub enforces write permissions for publishing; anyone with write access to the repository can change the published content. Use only a repository-specific fine-grained token, and do not keep the admin page open on an untrusted device.
+GitHub, not the static admin page, enforces repository write permissions. Anyone authorized to write to the repository can change the published content. Use a repository-specific fine-grained token and do not leave the admin page open on an untrusted device.
 
-## QR capacity
-
-The bundled QR encoder is self-contained and supports URLs up to 78 UTF-8 bytes. The default GitHub Pages URL fits this limit. If you use a longer custom domain/path, shorten the URL before generating the QR card.
+The bundled QR encoder is self-contained and supports UTF-8 URLs through QR version 10-M. The default Pages URL fits its capacity.
